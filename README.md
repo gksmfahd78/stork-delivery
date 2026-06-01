@@ -1,35 +1,23 @@
-# Highthon_StorkDelivery
+# Highthon Stork Delivery
 
-## 팀원
-#### 김민수, 이동현, 임재한
+Unity/C# delivery game project built during Highthon.
 
-제 6회 하이톤 대상(게임부문 1위)<br/>
+## Overview
 
-## 1. 정보
+This repository contains a hackathon game project made with Unity and C#. The project is kept as an archive of the game prototype and development process.
 
-### 제 6회 하이톤 대회 정보
-[바로가기](https://www.facebook.com/plugins/post.php?href=https%3A%2F%2Fwww.facebook.com%2Fhighthon%2Fposts%2F468121193874288)
+## Tech Stack
 
-### 대회 기간
-2020.1.18 (토) 13:00 ~ 2020.1.19 (일) 14:00
+- Unity
+- C#
 
-### 게임 사진
-<img src="https://github.com/gksmfahd78/Highthon_StorkDelivery/blob/master/Public/img/gam2.png" width="500px" height="250">
+## Running The Project
 
-### 대회 주제
-복덩이
+1. Install a Unity version compatible with the project.
+2. Open the repository folder from Unity Hub.
+3. Let Unity import assets and regenerate local metadata.
+4. Open the main scene and run the project from the editor.
 
-## 2. 유니티 버전
-* unity 2018.02.21f
+## Status
 
-## 3. 프로젝트 개요
-#### 발표 자료 [다운받기](https://github.com/gksmfahd78/Highthon_StorkDelivery/blob/master/Public/ppt/3%EB%AA%85%EA%B0%99%EC%9D%802%EB%AA%85.pptx)
-
-1. 게임 배경<br/>
-현대<br/>
-
-2. 게임장르<br/>
-블럭코딩 게임<br/>
-
-3. 게임 스토리<br/>
-새로운 해가 시작되는날, 황새는 아기를 배달하던 중 갑작스러운 사고에 의해 아기를 잃어버리게 됩니다. 황새는 아기를 다시 찾아 안전하게 배달할 수 있을까요?<br/>
+Legacy hackathon project. It is kept public as a portfolio/history item rather than an actively maintained game.
